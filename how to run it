@@ -1,0 +1,163 @@
+🎸 Air Guitar – Run Guide (Step-by-Step)
+
+This guide explains exactly how to run the Air Guitar project every time without errors.
+
+📌 One-time setup (already done)
+
+You only do this once:
+
+Python 3.11 installed
+
+.venv virtual environment created
+
+Required libraries installed
+
+air_guitar.py ready
+
+If this is done, skip straight to Daily Run Steps.
+
+▶️ DAILY RUN STEPS (MOST IMPORTANT)
+STEP 1: Open Terminal
+
+Press Cmd + Space
+
+Type Terminal
+
+Press Enter
+
+STEP 2: Go to the project folder
+cd ~/Downloads/Air-Guitar-main
+
+
+📍 If your folder is somewhere else, cd into that location instead.
+
+STEP 3: Activate the virtual environment
+source .venv/bin/activate
+
+
+✅ You’ll see this in terminal:
+
+(.venv)
+
+
+This means you’re using the correct Python.
+
+STEP 4: Run the program 🎸
+python air_guitar.py
+
+
+What should happen:
+
+Webcam opens 📷
+
+Vertical guitar strings appear
+
+Hand skeleton shows
+
+Moving your index finger plays sound 🎵
+
+STEP 5: Play
+
+Use index finger
+
+Move fast but short
+
+Focus on G, B, High-E strings
+
+For emotional songs → soft strums
+
+STEP 6: Close the program
+Best way:
+
+Click the camera window
+
+Press ESC
+
+Backup:
+Ctrl + C
+
+⚡ QUICK MODE (OPTIONAL BUT FIRE)
+Run everything with one command
+
+From inside Air-Guitar-main:
+
+nano run.sh
+
+
+Paste this:
+
+#!/bin/bash
+source .venv/bin/activate
+python air_guitar.py
+
+
+Save → Ctrl + O → Enter → Ctrl + X
+
+Make executable:
+
+chmod +x run.sh
+
+Next time, just run:
+./run.sh
+
+
+That’s it. No extra steps.
+
+🧠 COMMON PROBLEMS & FIXES
+❌ ModuleNotFoundError
+
+You forgot to activate .venv
+
+Fix:
+
+source .venv/bin/activate
+
+❌ Camera not opening
+
+Go to:
+
+System Settings → Privacy & Security → Camera
+
+Enable Terminal / Python
+
+Restart Terminal.
+
+❌ No sound
+
+Plug in earphones 🎧
+
+Close other apps using audio
+
+Try again
+
+❌ Program closes suddenly
+
+Reduce background apps
+
+Ensure good lighting
+
+Use short finger movements
+
+✅ HEALTH CHECK (when in doubt)
+
+Run:
+
+python --version
+
+
+Expected:
+
+Python 3.11.x
+
+
+If it’s not 3.11, stop and activate .venv again.
+
+🏁 FINAL NOTES
+
+Always activate .venv before running
+
+Don’t upgrade Python randomly
+
+Don’t delete .venv
+
+ESC = safe exit
